@@ -1,0 +1,92 @@
+/* Estilos generales */
+body {
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+/* Ejercicio 1: Modelo de Caja */
+.caja {
+    width: 200px;
+    height: 100px;
+    padding: 20px;
+    border: 5px solid black;
+    margin: 10px;
+    background-color: lightblue;
+}
+
+.content-box {
+    box-sizing: content-box; /* El tamaño visible es mayor */
+}
+
+.border-box {
+    box-sizing: border-box; /* El tamaño visible se mantiene */
+    background-color: lightgreen;
+}
+
+/* Ejercicio 2: Posicionamiento */
+.static {
+    position: static;
+    background: pink;
+    padding: 10px;
+}
+
+.relative {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    background: lightcoral;
+    padding: 10px;
+}
+
+.absolute {
+    position: absolute;
+    top: 250px;
+    left: 50px;
+    background: lightseagreen;
+    padding: 10px;
+}
+
+.fixed {
+    position: fixed;
+    bottom: 10px;
+    right: 10px;
+    background: orange;
+    padding: 10px;
+}
+
+/* Ejercicio 3: Propiedad Display */
+.inline {
+    display: inline;
+    background: lightyellow;
+}
+
+.block {
+    display: block;
+    background: lightgray;
+    margin-top: 10px;
+}
+
+.inline-block {
+    display: inline-block;
+    width: 120px;
+    height: 40px;
+    margin: 5px;
+    background: lightpink;
+}
+
+.oculto {
+    background: violet;
+    padding: 10px;
+}
+
+.oculto:hover {
+    display: none; /* Desaparece al pasar el mouse */
+}
+
+/* Ejercicio 4: Google Fonts */
+.google-font {
+    font-family: 'Roboto', sans-serif;
+    font-size: 20px;
+    color: darkblue;
+}
+
